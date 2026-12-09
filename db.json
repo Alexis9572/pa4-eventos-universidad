@@ -1,0 +1,49 @@
+{
+  "eventos": [
+    {
+      "titulo": "Conferencia de Inteligencia Artificial",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-15",
+      "lugar": "Auditorio Principal",
+      "id": "HflyLfYtLSI"
+    },
+    {
+      "titulo": "Taller de Desarrollo Web con React",
+      "tipo": "Taller",
+      "fecha": "2026-12-18",
+      "lugar": "Laboratorio de Cómputo 02",
+      "id": "QQrD8zmXjrA"
+    },
+    {
+      "titulo": "Seminario de Ciberseguridad",
+      "tipo": "Seminario",
+      "fecha": "2026-12-20",
+      "lugar": "Aula Magna",
+      "id": "peTipsOgPSk"
+    }
+  ],
+  "participantes": [
+    {
+      "nombre": "Carlos Quispe",
+      "correo": "cquispe@continental.edu.pe",
+      "rol": "Estudiante",
+      "eventoId": "HflyLfYtLSI",
+      "id": "0Y0m9fDYHdA"
+    },
+    {
+      "nombre": "Christian Alonso",
+      "correo": "cvega@continental.edu.pe",
+      "rol": "Docente",
+      "eventoId": "HflyLfYtLSI",
+      "id": "ZQ5DzfjLCJk"
+    },
+    {
+      "nombre": "Aldair Alexis",
+      "correo": "60729584@continental.edu.pe",
+      "rol": "Estudiante",
+      "eventoId": "",
+      "id": "nk195AwQcvo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
